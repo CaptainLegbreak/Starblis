@@ -1,0 +1,28 @@
+# Never commit Blizzard's files: keep the original game out of the repo.
+*.exe
+*.dll
+*.snp
+*.mpq
+*.MPQ
+*.pdb
+*.ilk
+orig/
+original/
+
+# Per-user reccmp config (points at your local copy of StarCraft.exe)
+reccmp-user.yml
+reccmp-build.yml
+
+# Build output
+build/
+out/
+*.obj
+*.lib
+*.map
+
+# Analysis scratch (radare2 / Ghidra projects)
+*.r2
+*.gpr
+*.rep/
+__pycache__/
+.venv/
